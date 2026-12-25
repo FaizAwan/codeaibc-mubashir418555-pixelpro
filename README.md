@@ -1,2 +1,5 @@
-# codeaibc-mubashir418555-pixelpro
-PIXELPRO by Mubashir khan
+# PIXELPRO
+
+Built by **Mubashir khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/mubashir418555/pixelpro/
